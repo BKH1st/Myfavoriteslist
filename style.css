@@ -2,15 +2,6 @@ img {
   width: 60%;
   height: 60%;
 }
-
-tr {
-  border: none;
-  border-color: aqua;
-}
-
-td {
-  border: none;
-  border-color: aqua;
-  object-fit: cover;
-  color: cyan;
+p {
+  color: darkorchid;
 }
