@@ -7,7 +7,7 @@ p {
 .grid-container {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 10px;
+  gap: 1px;
   margin: 0;
   padding: 0;
   border: 1px solid black;
