@@ -15,10 +15,15 @@ p {
 .img-box {
   width: 100%;
   height: 100%;
-  overflow-y: hidden;
+  overflow: hidden;
 }
 img {
   width: 100%;
-  height: 100%;
+  height: 300px;
   display: block;
+  object-fit: fill;
+}
+a {
+  position: sticky;
+  bottom: 1px;
 }

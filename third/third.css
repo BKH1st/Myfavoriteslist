@@ -24,3 +24,7 @@ img {
   height: 100%;
   display: block;
 }
+a {
+  position: sticky;
+  bottom: 1px;
+}
