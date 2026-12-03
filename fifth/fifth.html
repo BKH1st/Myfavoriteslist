@@ -1,65 +1,43 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
-    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My others</title>
     <link rel="stylesheet" href="fifth.css" />
   </head>
-  <body style="background-color: azure">
-    <div>
-      <h1>My others</h1>
-      <p>This is a simple page about my other interests.</p>
-    </div>
-    <div class="grid-container">
-      <div class="img-box">
-        <p>AbhigalMac</p>
-        <img src="abhigal mac.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>AlexisTexas</p>
-        <img src="alexistexas.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>Kendra Lust</p>
-        <img src="kendralust.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>ReenaSky</p>
-        <img src="ReenaSky.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>OliviaAustin</p>
-        <img src="oliviaAustin.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>AllieHaze</p>
-        <img src="AllieHaze.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>AudreyBitoni</p>
-        <img src="audreybitony.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>AngelWicky</p>
-        <img src="Angelwicky.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>Collen Sheehan</p>
-        <img src="AbhigalMorris.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>EmilyAddinson</p>
-        <img src="EmilyAddinson.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>CodiVore</p>
-        <img src="CodiVore.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>JoshephineJackson</p>
-        <img src="JoshephineJackson.jpg" alt="" />
-      </div>
-    </div>
+  <body>
+    <h1>My others</h1>
+    <p>This is a simple page about my other interests.</p>
+
+    <div class="grid-container" id="grid"></div>
     <a href="..\6th\6th.html">next</a>
+
+    <script>
+      const others = [
+        { label: "", src: "oliviaAustin.jpg" },
+        { label: "", src: "abhigal mac.jpg" },
+        { label: "", src: "AbhigalMorris.jpg" },
+        { label: "", src: "alexistexas.jpg" },
+        { label: "", src: "AllieHaze.jpg" },
+        { label: "", src: "Angelwicky.jpg" },
+        { label: "", src: "audreybitony.jpg" },
+        { label: "", src: "CodiVore.jpg" },
+        { label: "", src: "EmilyAddinson.jpg" },
+        { label: "", src: "evanotty.jpg" },
+        { label: "", src: "JoshephineJackson.jpg" },
+        { label: "", src: "kendralust.jpg" },
+      ];
+
+      document.getElementById("grid").innerHTML = [...others]
+        .map(
+          ({ label, src }) => `
+        <figure class="img-box">
+          <figcaption>${label}</figcaption>
+          <img src="${src}" alt="${label}" loading="lazy" />
+        </figure>`,
+        )
+        .join("");
+    </script>
   </body>
 </html>

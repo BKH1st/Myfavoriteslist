@@ -1,65 +1,43 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
-    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My others</title>
     <link rel="stylesheet" href="6th.css" />
   </head>
   <body>
-    <div>
-      <h1>My others</h1>
-      <p>This is a simple page about my other interests.</p>
-    </div>
-    <div class="grid-container">
-      <div class="img-box">
-        <p>AleksaMink</p>
-        <img src="AleksaMink.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>AlexisFawx</p>
-        <img src="AlexisFawx.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>AlanaPow</p>
-        <img src="AllanaPow.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>AnabellRed</p>
-        <img src="AnabelleRed.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>AutumnFalls</p>
-        <img src="AutumnFalls.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>BellaRolland</p>
-        <img src="BellaRoland.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>BlackBlossom</p>
-        <img src="BlakeBlossom.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>BrooklynWylde</p>
-        <img src="BrookeWylde.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>BunnyColby</p>
-        <img src="BunnyColby.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>ChloeSurreal</p>
-        <img src="ChloeSurreal.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>CorryChase</p>
-        <img src="CoryCase.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>DaisyStone</p>
-        <img src="DaisyStone.jpg" alt="" />
-      </div>
-    </div>
+    <h1>My others</h1>
+    <p>This is a simple page about my other interests.</p>
+
+    <div class="grid-container" id="grid"></div>
     <a href="..\7th\7th.html">next</a>
+
+    <script>
+      const others = [
+        { label: "", src: "AleksaMink.jpg" },
+        { label: "", src: "AlexisFawx.jpg" },
+        { label: "", src: "AllanaPow.jpg" },
+        { label: "", src: "AnabelleRed.jpg" },
+        { label: "", src: "AutumnFalls.jpg" },
+        { label: "", src: "BellaRoland.jpg" },
+        { label: "", src: "BlakeBlossom.jpg" },
+        { label: "", src: "BrookeWylde.jpg" },
+        { label: "", src: "BunnyColby.jpg" },
+        { label: "", src: "ChloeSurreal.jpg" },
+        { label: "", src: "CoryCase.jpg" },
+        { label: "", src: "DaisyStone.jpg" },
+      ];
+
+      document.getElementById("grid").innerHTML = [...others]
+        .map(
+          ({ label, src }) => `
+        <figure class="img-box">
+          <figcaption>${label}</figcaption>
+          <img src="${src}" alt="${label}" loading="lazy" />
+        </figure>`,
+        )
+        .join("");
+    </script>
   </body>
 </html>

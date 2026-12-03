@@ -1,65 +1,39 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
-    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My others</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div>
-      <h1>My others</h1>
-      <p>This is a simple page about my other interests.</p>
-    </div>
-    <div class="grid-container">
-      <div class="img-box">
-        <p>1</p>
-        <img src="videoframe_1977.png" alt="" />
-      </div>
-      <div class="img-box">
-        <p>2</p>
-        <img src="videoframe_6253.png" alt="" />
-      </div>
-      <div class="img-box">
-        <p>3</p>
-        <img src="videoframe_6383.png" alt="" />
-      </div>
-      <div class="img-box">
-        <p>4</p>
-        <img src="videoframe_7116.png" alt="" />
-      </div>
-      <div class="img-box">
-        <p>5</p>
-        <img src="videoframe_8964.png" alt="" />
-      </div>
-      <div class="img-box">
-        <p>6</p>
-        <img src="videoframe_9700.png" alt="" />
-      </div>
-      <div class="img-box">
-        <p>7</p>
-        <img src="videoframe_12528.png" alt="" />
-      </div>
-      <div class="img-box">
-        <p>8</p>
-        <img src="videoframe_14520.png" alt="" />
-      </div>
-      <div class="img-box">
-        <p>ValentinaNapi</p>
-        <img src="valentinaNappi.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>VioletMyers</p>
-        <img src="VioletMyers.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>VioletVoss</p>
-        <img src="VioletVoss.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>VivianTaylor</p>
-        <img src="VivianTaylor.jpg" alt="" />
-      </div>
-    </div>
+    <h1>My others</h1>
+    <p>This is a simple page about my other interests.</p>
+
+    <div class="grid-container" id="grid"></div>
     <a href="second/second.html">next</a>
+
+    <script>
+      const frames = [1977, 6253, 6383, 7116, 8964, 9700, 12528, 14520].map(
+        (n, i) => ({ label: i + 1, src: `videoframe_${n}.png` }),
+      );
+
+      const others = [
+        { label: "ValentinaNapi", src: "valentinaNappi.jpg" },
+        { label: "VioletMyers", src: "VioletMyers.jpg" },
+        { label: "VioletVoss", src: "VioletVoss.jpg" },
+        { label: "VivianTaylor", src: "VivianTaylor.jpg" },
+      ];
+
+      document.getElementById("grid").innerHTML = [...frames, ...others]
+        .map(
+          ({ label, src }) => `
+        <figure class="img-box">
+          <figcaption>${label}</figcaption>
+          <img src="${src}" alt="${label}" loading="lazy" />
+        </figure>`,
+        )
+        .join("");
+    </script>
   </body>
 </html>

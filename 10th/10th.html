@@ -1,65 +1,43 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
-    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My others</title>
     <link rel="stylesheet" href="10th.css" />
   </head>
   <body>
-    <div>
-      <h1>My others</h1>
-      <p>This is a simple page about my other interests.</p>
-    </div>
-    <div class="grid-container">
-      <div class="img-box">
-        <p>SkylarSow</p>
-        <img src="SkylarSnnow.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>SofiLee</p>
-        <img src="SofiLee.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>TrueKait</p>
-        <img src="TrueKait.jpg" alt="" />
-      </div>
-      <div class="img-box">
-        <p>4</p>
-        <img src="" alt="" />
-      </div>
-      <div class="img-box">
-        <p>5</p>
-        <img src="" alt="" />
-      </div>
-      <div class="img-box">
-        <p>6</p>
-        <img src="" alt="" />
-      </div>
-      <div class="img-box">
-        <p>7</p>
-        <img src="" alt="" />
-      </div>
-      <div class="img-box">
-        <p>8</p>
-        <img src="" alt="" />
-      </div>
-      <div class="img-box">
-        <p>9</p>
-        <img src="" alt="" />
-      </div>
-      <div class="img-box">
-        <p>10</p>
-        <img src="" alt="" />
-      </div>
-      <div class="img-box">
-        <p>11</p>
-        <img src="" alt="" />
-      </div>
-      <div class="img-box">
-        <p>12</p>
-        <img src="" alt="" />
-      </div>
-    </div>
+    <h1>My others</h1>
+    <p>This is a simple page about my other interests.</p>
+
+    <div class="grid-container" id="grid"></div>
     <a href="..\index.html">next</a>
+
+    <script>
+      const others = [
+        { label: "", src: "SkylarSnnow.jpg" },
+        { label: "", src: "SofiLee.jpg" },
+        { label: "", src: "TrueKait.jpg" },
+        { label: "", src: "ZoeyUso.jpg" },
+        { label: "", src: "ReenaSky.jpg" },
+        { label: "", src: "AlyceAnderson.jpg" },
+        { label: "", src: "AmaliaDavis.jpg" },
+        { label: "", src: "AngelYoungs.jpg" },
+        { label: "", src: "AubreeValentine.jpg" },
+        { label: "", src: "CubbiThompson.jpg" },
+        { label: "", src: "DianaRius.jpg" },
+        { label: "", src: "GiaDerza.jpg" },
+      ];
+
+      document.getElementById("grid").innerHTML = [...others]
+        .map(
+          ({ label, src }) => `
+        <figure class="img-box">
+          <figcaption>${label}</figcaption>
+          <img src="${src}" alt="${label}" loading="lazy" />
+        </figure>`,
+        )
+        .join("");
+    </script>
   </body>
 </html>
