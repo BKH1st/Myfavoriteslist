@@ -29,3 +29,8 @@ a {
 figure {
   margin: 0;
 }
+figcaption {
+  color: blue;
+  text-align: center;
+  font-size: xx-small;
+}

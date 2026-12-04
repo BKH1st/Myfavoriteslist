@@ -14,11 +14,6 @@
     <a href="second/second.html">next</a>
 
     <script>
-      const frames = [6383, 8964, 9700, 12528].map((n, i) => ({
-        label: i + 1,
-        src: `videoframe_${n}.png`,
-      }));
-
       const others = [
         { label: "ValentinaNapi", src: "valentinaNappi.jpg" },
         { label: "VioletMyers", src: "VioletMyers.jpg" },
@@ -27,10 +22,14 @@
         { label: "LucieWilde", src: "LucieWilde.jpg" },
         { label: "MarinaViscounty", src: "MarinaViscounty2.jpg" },
         { label: "MelodyMarks", src: "MelodyMarks.jpg" },
+        { label: "AngelYoungs", src: "AngelYoungs.jpg" },
+        { label: "DianaRius", src: "DianaRius.jpg" },
+        { label: "", src: "videoframe_9700.png" },
+        { label: "", src: "videoframe_12528.png" },
         { label: "VivianTaylor", src: "VivianTaylor.jpg" },
       ];
 
-      document.getElementById("grid").innerHTML = [...frames, ...others]
+      document.getElementById("grid").innerHTML = [...others]
         .map(
           ({ label, src }) => `
         <figure class="img-box">
