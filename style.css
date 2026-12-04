@@ -5,7 +5,7 @@ h1 {
 }
 p {
   text-align: center;
-  color: darkgrey;
+  color: darkgray;
   font-weight: lighter;
   font-style: italic;
   font-style: normal;
@@ -15,11 +15,29 @@ p {
 .grid-container {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 1px;
+  gap: 4px;
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow:
+    0 4px 8px 0 rgba(0, 0, 0, 0.2),
+    0 6px 20px 0 rgba(0, 0, 0, 0.19);
+
+  transition: transform 0.3s ease box-shadow 0.3s ease;
+}
+.grid-container:hover {
+  transform: rotateY(180deg);
+  box-shadow:
+    0 4px 10px 0 rgba(59, 130, 246, 0.4),
+    0 6px 20px 0 rgba(59, 130, 246, 0.25);
 }
 
 .img-box {
   overflow: hidden;
+  box-shadow:
+    0 4px 8px 0 rgba(0, 0, 0, 0.2),
+    0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  border-radius: 10px;
 }
 
 img {
