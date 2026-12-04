@@ -2,6 +2,7 @@ h1 {
   text-align: center;
   font-style: oblique;
   color: antiquewhite;
+  margin-bottom: 0;
 }
 p {
   text-align: center;
@@ -10,7 +11,9 @@ p {
   font-style: italic;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
-
+h1 + p {
+  margin-top: 0;
+}
 .grid-container {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
