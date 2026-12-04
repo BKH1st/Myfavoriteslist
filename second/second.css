@@ -29,3 +29,7 @@ a {
 figure {
   margin: 0;
 }
+figcaption {
+  text-align: center;
+  font-size: smaller;
+}
